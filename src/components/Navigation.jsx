@@ -1,10 +1,8 @@
 import React from "react";
-import { Link, useLocation } from "react-react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 
 const Navigation = () => {
   const location = useLocation();
-
-  // Function untuk mengecek apakah link aktif
   const isActive = (path) => {
     return location.pathname === path;
   };
